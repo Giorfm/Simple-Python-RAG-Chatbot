@@ -1,0 +1,16 @@
+# Rahasia - JANGAN PERNAH di-commit
+.env
+
+# Vector database (dibuat ulang lewat `python ingest.py`)
+chroma_db/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
